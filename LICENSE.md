@@ -1,4 +1,4 @@
-
+new survive lava for brainrots Script is the best survive lava for brainrots Script, featuring unlimited stamina and auto-sell. Safe and powerful for
 
 
 
